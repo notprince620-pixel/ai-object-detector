@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI OBJECT DETECTOR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">AI <span>OBJECT DETECTOR</span></div>
+    <div class="status">
+      <span class="status-dot"></span>
+      SYSTEM READY
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="intro">
+      <p class="eyebrow">ARTIFICIAL INTELLIGENCE SYSTEM</p>
+      <h1>See the world with <span>AI.</span></h1>
+      <p class="subtitle">
+        Real-time object detection using your camera.
+      </p>
+    </section>
+
+    <section class="main-grid">
+      <div class="panel camera-panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Live Camera</h2>
+            <p>Camera object scanning</p>
+          </div>
+          <span class="live-tag">LIVE</span>
+        </div>
+
+        <div class="camera-box">
+          <video id="camera" autoplay muted playsinline></video>
+          <canvas id="overlay"></canvas>
+          <div id="camera-message">Camera is not started</div>
+        </div>
+
+        <div class="camera-actions">
+          <button id="startBtn">START CAMERA</button>
+          <button id="stopBtn" class="secondary">STOP CAMERA</button>
+        </div>
+        <button id="analyzeBtn" class="analyze-btn" disabled>
+  ✦ SCAN & ANALYZE WITH GEMINI
+</button>
+      </div>
+      
+
+      <div class="panel result-panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Detection Results</h2>
+            <p>Live AI analysis</p>
+          </div>
+          <span class="result-icon">✦</span>
+        </div>
+
+        <div class="count-card">
+          <span>OBJECTS DETECTED</span>
+          <strong id="objectCount">0</strong>
+        </div>
+
+        <div class="detected-heading">CURRENT OBJECTS</div>
+        <div id="results" class="results">
+          <p class="empty">No objects detected yet.</p>
+        </div>
+
+        <div class="insight">
+          <span>AI INSIGHT</span>
+          <p id="insightText">Start your camera to begin object detection.</p>
+        </div>
+        <div class="gemini-panel">
+  <div class="gemini-title">✦ GEMINI AI ANALYSIS</div>
+  <div id="geminiResult">
+    Capture an image and click Scan & Analyze to get detailed AI information.
+  </div>
+</div>
+
+        <label class="voice-option">
+          <input type="checkbox" id="voiceToggle">
+          Enable voice announcements
+        </label>
+      </div>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Detection History</h2>
+          <p>Recently detected objects</p>
+        </div>
+        <button id="clearHistory" class="clear-btn">CLEAR HISTORY</button>
+      </div>
+      <div id="history" class="history-list">
+        <p class="empty">Your detection history will appear here.</p>
+      </div>
+    </section>
+
+    <footer>
+      AI OBJECT DETECTOR <span>•</span> POWERED BY TENSORFLOW.JS
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3"></script>
+  <script src="script.js"></script>
+</body>
+</html>
