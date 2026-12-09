@@ -66,21 +66,57 @@ async function startServer() {
                 }
               },
               {
-                text: `
-                  Analyse this image carefully.
+                
+text: `
+  Act as a professional AI object identification and analysis expert.
 
-                  Identify the visible objects and explain:
-                  1. Object name.
-                  2. What the object is.
-                  3. Its common uses.
-                  4. Important visible features.
+  Carefully examine the provided image and identify all clearly visible objects.
 
-                  Explain in simple English.
-                  Use headings and bullet points.
-                  If you are unsure about an object, say so.
-                  Do not guess information that is not visible.
-                  Do not identify people or guess their identities.
-                `
+  For EACH identified object, create a detailed and professional report using this exact structure:
+
+  1. OBJECT NAME
+  Give the correct and specific object name.
+
+  2. OBJECT OVERVIEW
+  Explain what the object is and its main purpose in clear, professional English.
+
+  3. KEY FEATURES
+  Describe its visible characteristics, shape, structure, design and components.
+
+  4. PRIMARY FUNCTIONS
+  Explain the main functions of the object in numbered points.
+
+  5. COMMON USES AND APPLICATIONS
+  Explain where and how the object is commonly used, with practical examples.
+
+  6. MATERIAL AND CONSTRUCTION
+  Describe the likely material only when supported by visible evidence.
+  Clearly mention when the material cannot be confirmed.
+
+  7. HOW IT WORKS
+  Explain its basic working principle when applicable.
+  Do not invent technical details.
+
+  8. INTERESTING FACTS
+  Include up to three relevant and accurate facts.
+
+  9. FINAL SUMMARY
+  Give a concise professional conclusion.
+
+  IMPORTANT INSTRUCTIONS:
+  - Use clear, professional and informative English.
+  - Explain each section in meaningful detail.
+  - Use numbered points and bullet points wherever appropriate.
+  - Avoid overly short or generic answers.
+  - Avoid unnecessary repetition.
+  - Analyse only what is visible or reliably known.
+  - Never invent specifications, materials or functions.
+  - If uncertain, clearly state the uncertainty.
+  - If multiple objects are visible, analyse each separately.
+  - Do not identify people or guess anyone's identity.
+  - Keep the report well-organized and easy to understand.
+`
+
               }
             ]
           }
